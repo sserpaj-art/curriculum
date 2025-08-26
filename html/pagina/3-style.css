@@ -1,0 +1,129 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #20144d;
+    color: #fdd6d6;
+    text-align: center;
+}
+
+header {
+    background-color: #46427a;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 18px;
+    padding: 8px 15px;
+    border-radius: 8px;
+    transition: all 0.3s ease-in-out;
+}
+
+nav a:hover {
+    background-color: ;
+    color: #0e0044;
+    transform: translateY(-2px);
+}
+
+section {
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+section img {
+    border-radius: 15px;
+    margin-bottom: 15px;
+    width: 160px;
+    height: 200px;
+    object-fit: cover;
+}
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.info-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.info-card, .inf-card {
+    background-color: #3f3b61;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+    width: 90%;
+    max-width: 600px;
+    text-align: left;
+}
+
+.info-card h2,
+.inf-card h2 {
+    margin-bottom: 10px;
+    color: #fdd6d6;
+}
+
+.info-card p,
+.inf-card p,
+.info-card ul,
+.inf-card ol {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.info-card ul,
+.inf-card ol {
+    padding-left: 20px;
+}
+
+.info-card ul li,
+.inf-card ol li {
+    margin-bottom: 8px;
+}
+
+/* Botones unificados estilo moderno */
+
+.botones {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    background-color: #3f3b61;
+    border: none;
+    color: white;
+    padding: 12px 30px;
+    font-size: 16px;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: background 0.3s ease-in-out, transform 0.2s ease-in-out;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn:hover {
+    background-color: #1928aa;
+    color: black;
+    transform: translateY(-2px);
+}

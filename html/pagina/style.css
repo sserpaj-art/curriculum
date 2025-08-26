@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+body { 
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #20144d;
+    color: #fdd6d6;
+    text-align: center;
+}
+
+header {
+    background-color: #46427a;
+    color: white;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+nav a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+    transition: all 0.3s ease-in-out;
+}
+
+nav a:hover {
+    background-color: #e2d3d3;
+    color: #0e0044;
+    transform: translateY(-2px);
+}
+
+section {
+    margin-top: 30px;
+}
+
+h1 {
+    color: #fdd6d6;
+    font-size: 28px;
+    margin: 10px 0;
+}
+
+p {
+    width: 90%;
+    max-width: 700px;
+    margin: 10px auto;
+    line-height: 1.5;
+    font-size: 18px;
+}
+
+section img {
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+
+.botones {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    background-color: #3f3b61;
+    border: none;
+    color: white;
+    padding: 12px 30px;
+    font-size: 16px;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: background 0.3s ease-in-out, transform 0.2s ease-in-out;
+    text-decoration: none; /* para enlaces <a> */
+    display: inline-block;
+}
+
+.btn:hover {
+    background-color: #1928aa;
+    color: black;
+    transform: translateY(-2px);
+}

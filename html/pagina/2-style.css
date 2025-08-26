@@ -1,0 +1,160 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #20144d;
+    color: #fdd6d6;
+    text-align: center;
+}
+
+
+header {
+    background-color: #46427a;
+    padding: 20px ;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  
+}
+
+header img.ref {
+    width: 0px;
+    cursor: pointer;
+}
+
+
+nav {
+    display: flex;
+    gap: 40px; 
+    justify-content: center;
+    align-items: center;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 18px;
+    padding: 8px 15px;
+    border-radius: 8px;
+    transition: all 0.3s ease-in-out;
+}
+
+nav a:hover {
+    background-color:#e2d3d3 ;
+    color: #0e0044;
+    transform: translateY(-2px);
+}
+
+
+section {
+    margin-top: 30px;
+}
+
+section img {
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 28px;
+    margin: 10px 0;
+}
+
+
+.titulo-servicios {
+    display: inline-block;
+    background-color: rgba(63, 59, 97, 0.8);
+    padding: 10px 20px;
+    border-radius: 15px;
+    font-size: 26px;
+    color: #fdd6d6;
+    font-weight: bold;
+    margin: 30px 0 20px 0;
+    text-align: center;
+}
+
+
+section p {
+    width: 50%;
+    margin: 0 auto 30px auto;
+    line-height: 1.5;
+    font-size: 18px;
+}
+
+
+.servicios-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.servicio-cuadro {
+    background-color: #3f3b61;
+    color: #fdd6d6;
+    width: 280px; 
+    min-height: 250px; 
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.4);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.servicio-cuadro:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.5);
+}
+
+.servicio-cuadro i {
+    display: block;
+    margin-bottom: 15px;
+}
+
+.servicio-cuadro h3 {
+    margin: 10px 0;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.servicio-cuadro p {
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+.botones {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.btn {
+    background-color: #3f3b61;
+    border: none;
+    color: white;
+    padding: 12px 30px;
+    font-size: 16px;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: background 0.3s ease-in-out, transform 0.2s ease-in-out;
+}
+
+.btn:hover {
+    background-color: #1928aa;
+    color: black;
+    transform: translateY(-2px);
+}
+
+.botones-wrapper {
+    display: flex;
+    justify-content: center; /* centra horizontalmente */
+    gap: 20px; /* separa los botones */
+    margin-top: 30px; /* espacio arriba */
+}
